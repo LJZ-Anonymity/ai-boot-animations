@@ -1,8 +1,14 @@
+<div align="center">
+
 # AI Boot Animations
 
 [中文](README.md) | English
 
-[![License: GPL-3.0](https://img.shields.io/github/license/wynneceles/ai-boot-animations?color=blue)](LICENSE) [![Release](https://raw.githubusercontent.com/wynneceles/ai-boot-animations/badges/release.svg)](https://github.com/wynneceles/ai-boot-animations/releases/latest) ![macOS 13+](https://img.shields.io/badge/macOS-13%2B-black?logo=apple) ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4) ![Linux X11 / Wayland (beta)](https://img.shields.io/badge/Linux-X11%20%2F%20Wayland%20%C2%B7%20beta-FCC624?logo=linux&logoColor=white) [![Stars](https://img.shields.io/github/stars/wynneceles/ai-boot-animations?style=flat&color=yellow&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDIuOGwyLjcgNS42IDYuMS45LTQuNCA0LjMgMSA2LjFMMTIgMTYuOGwtNS40IDIuOSAxLTYuMS00LjQtNC4zIDYuMS0uOXoiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==)](https://github.com/wynneceles/ai-boot-animations/stargazers) [![Downloads](https://raw.githubusercontent.com/wynneceles/ai-boot-animations/badges/downloads.svg)](https://github.com/wynneceles/ai-boot-animations/releases)
+[![Code license: GPL-3.0](https://img.shields.io/badge/code-GPL--3.0-blue)](LICENSE) [![Animation assets: CC BY-NC-ND 4.0, no modified redistribution](https://img.shields.io/badge/animations-CC%20BY--NC--ND%204.0-red)](#rules)
+
+[![Release](https://raw.githubusercontent.com/wynneceles/ai-boot-animations/badges/release.svg)](https://github.com/wynneceles/ai-boot-animations/releases/latest) ![macOS 13+](https://img.shields.io/badge/macOS-13%2B-black?logo=apple) ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4) ![Linux X11 / Wayland (beta)](https://img.shields.io/badge/Linux-X11%20%2F%20Wayland%20%C2%B7%20beta-FCC624?logo=linux&logoColor=white) [![Stars](https://img.shields.io/github/stars/wynneceles/ai-boot-animations?style=flat&color=yellow&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDIuOGwyLjcgNS42IDYuMS45LTQuNCA0LjMgMSA2LjFMMTIgMTYuOGwtNS40IDIuOSAxLTYuMS00LjQtNC4zIDYuMS0uOXoiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==)](https://github.com/wynneceles/ai-boot-animations/stargazers) [![Downloads](https://raw.githubusercontent.com/wynneceles/ai-boot-animations/badges/downloads.svg)](https://github.com/wynneceles/ai-boot-animations/releases)
+
+</div>
 
 <p align="center">
   <a href="#install-mac"><img src="docs/buttons/mac.en.svg" alt="Install on macOS" height="40"></a>
@@ -13,6 +19,21 @@
 </p>
 
 Add boot animations to AI desktop apps on macOS, Windows, and Linux (Linux currently has the Gemini edition only): whenever you open an app, an intro animation plays over its window, then fades out to reveal the real UI underneath, leaving a translucent animated background. Each animation is a standalone lightweight helper that **never modifies the app itself** and can be uninstalled in one click at any time.
+
+<a id="rules"></a>
+## Usage rules
+
+> [!IMPORTANT]
+> **You may modify the code, but you may not redistribute modified versions of the videos or audio.** They are licensed separately.
+
+- **Animation assets** (videos, audio, preview images): [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+  - ✅ Download, install, and use them yourself; share them unmodified with attribution
+  - ❌ No commercial use, including sales, paid distribution, or commercial promotion
+  - ❌ No redistribution of modified versions, including frame-interpolated, recolored, re-edited, or re-scored ones; to publish one, get the author's permission first
+- **Code**: [GPL-3.0](LICENSE), free to use and modify; if you distribute modified versions, you must open-source them under the same license and retain attribution
+- **Characters and costumes**: additional rights apply, see `assets/LICENSE.md` in each folder
+
+## Animations
 
 | App | Animation | Install |
 |---|---|---|
@@ -192,10 +213,5 @@ Once installed, a small star ✨ stays in the menu bar (or the bottom-right syst
 </p>
 
 For detailed instructions, config options, and uninstall steps, see [claude/README.en.md](claude/README.en.md).
-
-## License
-
-- Code: [GPL-3.0](LICENSE) — free to use and modify; if you distribute modified versions, you must open-source them under the same license and retain attribution
-- Animation assets: documented individually in each folder's `assets/LICENSE.md` (the Claude animation is licensed under CC BY-NC-ND 4.0: free to install and share, no commercial use, no modified redistribution)
 
 > Unofficial fan project, not affiliated with the developers of the respective AI apps. Claude is a trademark of Anthropic, ChatGPT and Codex are trademarks of OpenAI, Gemini and Antigravity are trademarks of Google, and DeepSeek is a trademark of its respective owner.
