@@ -21,16 +21,16 @@
 Add boot animations to AI desktop apps on macOS, Windows, and Linux (Linux currently has the Gemini edition only): whenever you open an app, an intro animation plays over its window, then fades out to reveal the real UI underneath, leaving a translucent animated background. Each animation is a standalone lightweight helper that **never modifies the app itself** and can be uninstalled in one click at any time.
 
 <a id="rules"></a>
-## Usage rules
+## Usage & License
 
-> [!IMPORTANT]
-> **You may modify the code, but you may not redistribute modified versions of the videos or audio.** They are licensed separately.
+> [!NOTE]
+> Code and animation assets are licensed separately: **you may freely modify the code, while the videos and audio may only be shared unmodified (no redistribution of modified versions).**
 
 - **Animation assets** (videos, audio, preview images): [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
-  - ✅ Download, install, and use them yourself; share them unmodified with attribution
-  - ❌ No commercial use, including sales, paid distribution, or commercial promotion
-  - ❌ No redistribution of modified versions, including frame-interpolated, recolored, re-edited, or re-scored ones; to publish one, get the author's permission first
-- **Code**: [GPL-3.0](LICENSE), free to use and modify; if you distribute modified versions, you must open-source them under the same license and retain attribution
+  - ✅ Personal download and use, and unmodified sharing with attribution
+  - ❌ No commercial use (sales, paid distribution, commercial promotion, etc.)
+  - ❌ No redistribution of modified versions (including frame-interpolated, recolored, re-edited, or re-scored ones); please contact the author for permission before publishing derivatives
+- **Code**: [GPL-3.0](LICENSE), free to use and modify; distributed modifications must remain open-source under the same license with attribution
 - **Characters and costumes**: additional rights apply, see `assets/LICENSE.md` in each folder
 
 ## Animations

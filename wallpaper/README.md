@@ -90,10 +90,10 @@ Windows 上已经有成熟的动态壁纸软件，把下面的循环视频导进
 | Gemini | [loop.mp4](https://github.com/wynneceles/ai-boot-animations/raw/main/antigravity/assets/loop.mp4) |
 | DeepSeek | [loop.mp4](https://github.com/wynneceles/ai-boot-animations/raw/main/deepseek/assets/loop.mp4) |
 
-- **Wallpaper Engine**：打开「壁纸编辑器 → 创建壁纸」，选下载的 `loop.mp4`，在本地使用即可；想发布到创意工坊，请遵守下面的转发规矩
+- **Wallpaper Engine**：打开「壁纸编辑器 → 创建壁纸」，选下载的 `loop.mp4`，在本地使用即可；如需发布到创意工坊，请按下方授权说明署名并保持原样
 - **Lively Wallpaper**（免费，微软商店可装）：点「＋」添加壁纸，选下载的 `loop.mp4`
 
-> ⚠️ **视频按 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans) 授权：可以原样转发，须注明作者 wynneceles 并附上[本仓库链接](https://github.com/wynneceles/ai-boot-animations)。禁止商用，禁止修改后再发布（补帧、调色、重剪、换音轨都算）。上传到创意工坊等平台也按这条执行。**
+> ⚠️ **视频按 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans) 授权：可以原样转发，须注明作者 wynneceles 并附上[本仓库链接](https://github.com/wynneceles/ai-boot-animations)。不可商用，不可修改后再发布（包括补帧、调色、重剪、换音轨等），上传至创意工坊等平台同样适用。**
 
 ## 授权
 

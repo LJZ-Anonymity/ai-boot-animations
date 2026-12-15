@@ -91,10 +91,10 @@ Windows already has mature live wallpaper apps that can play the loop videos bel
 | Gemini | [loop.mp4](https://github.com/wynneceles/ai-boot-animations/raw/main/antigravity/assets/loop.mp4) |
 | DeepSeek | [loop.mp4](https://github.com/wynneceles/ai-boot-animations/raw/main/deepseek/assets/loop.mp4) |
 
-- **Wallpaper Engine**: open "Wallpaper Editor → Create Wallpaper", pick the downloaded `loop.mp4` and use it locally. To publish it to the Workshop, follow the sharing rules below
+- **Wallpaper Engine**: open "Wallpaper Editor → Create Wallpaper", pick the downloaded `loop.mp4` and use it locally. If you publish it to the Workshop, please follow the license terms below.
 - **Lively Wallpaper** (free, available in the Microsoft Store): click "+" to add a wallpaper and pick the downloaded `loop.mp4`.
 
-> ⚠️ **The videos are licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): you may share them unmodified, crediting wynneceles and linking to [this repository](https://github.com/wynneceles/ai-boot-animations). No commercial use, and no redistribution of modified versions (including frame-interpolated, recolored, re-edited, or re-scored ones). The same rules apply to uploads to the Workshop or any other platform.**
+> ⚠️ **The videos are licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): you may share them unmodified, crediting wynneceles and linking to [this repository](https://github.com/wynneceles/ai-boot-animations). No commercial use, and no redistribution of modified versions (including frame-interpolated, recolored, re-edited, or re-scored ones). The same terms apply to uploads to the Workshop or any other platform.**
 
 ## License
 
